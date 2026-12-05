@@ -22,6 +22,11 @@ intelligence.
 
 *Being a Sushi Chef is sometimes easier than debugging C code.*
 
+## Sushi Made by Me
+
+Here is some sushi I made at work.
+
+![My Sushi](./sushi.jpg)
 ---
 
 [Back to Home](./index.html)
