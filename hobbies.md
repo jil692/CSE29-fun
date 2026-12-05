@@ -28,5 +28,5 @@ Here is some sushi I made at work.
 
 ![My Sushi](./Sushi.jpg)
 ---
-
+ 
 [Back to Home](./index.html)
