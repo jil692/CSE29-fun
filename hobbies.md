@@ -26,7 +26,7 @@ intelligence.
 
 Here is some sushi I made at work.
 
-![My Sushi](./sushi.jpg)
+![My Sushi](./Sushi.jpg)
 ---
 
 [Back to Home](./index.html)
