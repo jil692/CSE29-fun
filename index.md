@@ -1,7 +1,9 @@
-Hello, I'm Jingfeng
+# Hello, I'm Jingfeng!
 
-Waiting for retake exam 1,2,3. I'm cooked.
+Waiting for retake exams 1, 2, and 3. **I'm cooked.**
 
-Major in Computer Science.
+## About Me
 
-Sushi Chef.
+- Name: Jingfeng Li
+- Major: Computer Science
+- Occupation: Sushi Chef
