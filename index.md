@@ -1,32 +1,13 @@
-# My Hobbies and Work Experience
+# Hello, I'm Jingfeng!
 
-## My Journey as a Sushi Chef
+Waiting for retake exams 1, 2, and 3. **I'm cooked.**
 
-It took me two years to become a **Sushi Chef**.
+## About Me
 
-Before becoming a Sushi Chef, I worked as a server at a
-hot pot restaurant.
+- Name: Jingfeng Li
+- Major: Computer Science
+- Occupation: Sushi Chef
 
-Working in the restaurant industry has taught me the
-importance of patience, teamwork, and communication.
+## More About Me
 
-## Computer Science
-
-Besides working as a Sushi Chef, I am also a Computer
-Science student at UC San Diego.
-
-I am interested in software development and artificial
-intelligence.
-
-## Fun Fact
-
-*Being a Sushi Chef is sometimes easier than debugging C code.*
-
-## Sushi Made by Me
-
-Here is some sushi I made at work.
-
-![My Sushi](./Sushi.jpg)
----
- 
-[Back to Home](./index.html)
+[My Hobbies and Work Experience](./hobbies.html)
